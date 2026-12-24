@@ -4,7 +4,7 @@ I am a 17 year old full stack developer from [Moon](https://www.google.com/searc
 </br>
 
 > [!IMPORTANT]    
-> I have knowledge of HTML, CSS, Tailwind CSS, JavaScript, and React, and I'm continuously improving my skills.
+> I have knowledge of HTML, CSS, Tailwind CSS, JavaScript, React, NodeJS, MongoDB, Express, and NextJS, and I'm continuously improving my skills.
 
 </br>
 
